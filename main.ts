@@ -476,7 +476,7 @@ function solvePuzzle(puzzle) {
   // puzzles, whose cascades do not finish in the wall budget anyway.
   const probeBudget = {
     lineSolves: 0,
-    lineSolveLimit: area > 3000 ? 30000 + area * 5 : 200000 + area * 60,
+    lineSolveLimit: area > 3000 ? 12000 + area * 2 : 200000 + area * 60,
   };
   const st = propagate(grid, W, H, rows, cols, probeBudget);
   if (st !== 0) return grid;
